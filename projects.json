@@ -1,0 +1,62 @@
+[
+  {
+    "repository": "fdm-fit-lab",
+    "task": "Measure a fit",
+    "runtime": "OpenSCAD, Node 24",
+    "result": "Six coupons and a CSV report"
+  },
+  {
+    "repository": "stl-check-repair",
+    "task": "Find a broken mesh",
+    "runtime": "Node 24",
+    "result": "STL topology and conservative cleanup"
+  },
+  {
+    "repository": "print-cost-notebook",
+    "task": "Estimate a batch",
+    "runtime": "Node 24",
+    "result": "Mass, energy and cost per part"
+  },
+  {
+    "repository": "parametric-print-parts",
+    "task": "Change a dimension",
+    "runtime": "Node 24, OpenSCAD",
+    "result": "SCAD source and JSON recipe"
+  },
+  {
+    "repository": "fusion-recipe-studio",
+    "task": "Run a design recipe",
+    "runtime": "Autodesk Fusion",
+    "result": "Local STEP and STL export"
+  },
+  {
+    "repository": "spherical-lithophane",
+    "task": "Print a monochrome photo",
+    "runtime": "Node 24",
+    "result": "Two hemispheres and a ring"
+  },
+  {
+    "repository": "colour-lithophane",
+    "task": "Print a colour photo",
+    "runtime": "Python 3.12, optional web editor",
+    "result": "Multi-part 3MF and calibration target"
+  },
+  {
+    "repository": "qr-nfc-stl",
+    "task": "Design an NFC tag",
+    "runtime": "Node 24",
+    "result": "Raised QR code and pause height"
+  },
+  {
+    "repository": "print-mechanics",
+    "task": "Compare orientations",
+    "runtime": "Python 3.12",
+    "result": "Geometry and linear elastic analysis"
+  },
+  {
+    "repository": "print-vision-local",
+    "task": "Review a camera frame",
+    "runtime": "Python 3.12, Node 24, Obico",
+    "result": "Local JPEG inference"
+  }
+]

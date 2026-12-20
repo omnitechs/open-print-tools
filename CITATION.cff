@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software when reporting results."
+title: "OmniTechs • Open 3D printing tools"
+authors:
+  - name: OmniTechs
+repository-code: "https://github.com/omnitechs/open-print-tools"
+license: MIT
+type: software
