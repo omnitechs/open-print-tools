@@ -1,5 +1,7 @@
 # OmniTechs • Open 3D printing tools
 
+[English](README.md) · [Nederlands](README.nl.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
 Choose a local tool for your next print. Each project has independent source downloads, examples and tests.
 
 ![Rendered hole gauge and overhang test from FDM Fit Lab](coupons.png)
